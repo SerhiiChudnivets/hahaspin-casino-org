@@ -1,8 +1,7 @@
 {
   "name": "hahaspin-casino.org",
   "site_name": "HahaSpin Casino UK: Games & Exclusive Bonuses",
-  "html_head": "<link rel=\"canonical\" href=\"https://hahaspin-casino.org/\">\n<meta property=\"og:locale\" content=\"en\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"HahaSpin Casino UK: Games & Exclusive Bonuses\">\n<meta property=\"og:description\" content=\"HahaSpin Casino UK offers an extensive gaming library featuring thousands of video slots and exciting jackpots. Join now and start exploring our platform!\">\n<meta property=\"og:url\" content=\"https://hahaspin-casino.org/\">\n<meta property=\"og:site_name\" content= \"HahaSpin Casino\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta name=\"twitter:title\" content=\"HahaSpin Casino UK: Games & Exclusive Bonuses\">\n<meta name=\"twitter:description\" content=\"HahaSpin Casino UK offers an extensive gaming library featuring thousands of video slots and exciting jackpots. Join now and start exploring our platform!\">",
-  "url": "hahaspin-casino.org",
+  "html_head": "<link rel=\"canonical\" href=\"https://hahaspin-casino.org/\">",
   "template": "tupchiy",
   "language_code": "en",
   "allow_indexing": false,
@@ -245,8 +244,9 @@
       "question": "Is HahaSpin Casino open to players in the United Kingdom?"
     }
   ],
-  "_generated_at": "2026-11-19T11:08:32.055Z",
+  "url": "hahaspin-casino.org",
+  "_generated_at": "2026-11-27T15:14:34.688Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-11-19T11:08:32.831Z",
-  "_deploy_trigger": "a9cgi"
+  "_last_deploy": "2026-11-27T15:14:35.329Z",
+  "_deploy_trigger": "0ky04b"
 }
